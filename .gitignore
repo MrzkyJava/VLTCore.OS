@@ -1,0 +1,9 @@
+*.iso
+*.img
+*.qcow2
+*.vdi
+*.tar.gz
+cubic-proyek/
+cubic-proyek
+tahap1/assets/cubic-proyek/
+output/
