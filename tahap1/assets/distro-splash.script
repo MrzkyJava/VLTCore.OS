@@ -1,0 +1,14 @@
+logo = Image("logo-distro.png");
+screen_w = Window.GetWidth();
+screen_h = Window.GetHeight();
+logo_w = logo.GetWidth();
+logo_h = logo.GetHeight();
+
+sprite = Sprite(logo);
+sprite.SetX(screen_w / 2 - logo_w / 2);
+sprite.SetY(screen_h / 2 - logo_h / 2);
+sprite.SetZ(10);
+
+fun refresh_callback () {
+}
+Plymouth.SetRefreshFunction (refresh_callback);
