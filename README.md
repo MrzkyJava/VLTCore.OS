@@ -9,7 +9,7 @@ Repository ini berisi seluruh konfigurasi sistem, skrip otomatisasi *build*, ase
 * **Anggota Kelompok:**
 1. [Rasya] — [25101122] *(Koordinator Git & Rilis)*
 2. [Muhammad Rizky Ramli] — [251011013] *(Login Manager LightDM)*
-3. [reza Saskia Aprilia] — [251011016] *(Desktop Environment XFCE)*
+3. [Reza Saskia Aprilia] — [251011016] *(Desktop Environment XFCE)*
 4. [Ahmad Muqsit Rahman] — [251011085] *(Skrip first-login.sh)*
 5. [Arif Rahman Hakim] — [251011083] *(Skrip Pemasangan Chroot)*
 6. [Muhammad Rizky Bachri] — [251011154] *(Boot Splash Plymouth)*
