@@ -16,7 +16,7 @@ Repository ini berisi seluruh konfigurasi sistem, skrip otomatisasi *build*, ase
 7. [Aprian adhi nugraha] — [251011114] *(Aset Visual)*
 8. [M.Walil Arham Azhar] — [251011116] *(Daftar Paket)*
 9. [Apriyansa MahruLestari] — [251011004] *(Dokumentasi)*
-10. [Meidy Aprilia Tjan] — [251011025] *(QA / Pengujian)*
+10.[Meidy Aprilia Tjan] — [251011025] *(QA / Pengujian)*
 
 ---
 
