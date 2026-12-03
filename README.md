@@ -15,7 +15,7 @@ Repository ini berisi seluruh konfigurasi sistem, skrip otomatisasi *build*, ase
 6. [Muhammad Rizky Bachri] — [251011154] *(Boot Splash Plymouth)*
 7. [Aprian adhi nugraha] — [251011114] *(Aset Visual)*
 8. [M.Walil Arham Azhar] — [251011116] *(Daftar Paket)*
-9. [Apriyansa MahruLestari] — [251011004] *(Dokumentasi)*
+9. [Apriyansa Mahru Lestari] — [251011004] *(Dokumentasi)*
 10.[Meidy Aprilia Tjan] — [251011025] *(QA / Pengujian)*
 
 ---
