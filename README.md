@@ -278,5 +278,3 @@ Setelah itu buat *Pull Request* ke `main`, tinjau bersama, dan Koordinator Git (
 
 ---
 
-## Rencana Target Tahap 2
-* [isi sesuai rencana kelompok: use case, arsitektur, sistem init, modifikasi kernel]
